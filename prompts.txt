@@ -1,0 +1,7 @@
+1 - Crée le squelette d'une page HTML qui servira de portfolio, avec des sections A propos, Compétences, Projets, Contact. Ajoute une feuille de style CSS très simple avec un thème moderne et sobre.
+
+-> page avec mode sombre/clair automatique, pied et en-tête, quatre sections, boutons fonctionnels, ect.
+
+2 - voici les modifications que j'ai apportées. ajoute un bouton dans l'en-tête de la page permettant de basculer du mode clair au mode sombre et inversement. le thème par défaut de la page est celui du navigateur.
+
+-> bouton pour changer de thème, script JS pour gérer l'interaction avec, modification du CSS pour appliquer le choix de l'utilisateur.

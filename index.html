@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prénom Nom — Portfolio</title>
+  <meta name="description" content="Portfolio de Prénom Nom, [votre métier].">
+  <link rel="stylesheet" href="style.css">
+  <!-- Appliqué dès le chargement pour éviter un flash de thème -->
+  <script src="theme.js"></script>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Jaques Durand</a>
+      <div class="header-right">
+        <nav aria-label="Navigation principale">
+          <ul class="nav-list">
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Changer de thème" title="Changer de thème">
+          <!-- Lune : affichée en mode clair -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <!-- Soleil : affiché en mode sombre -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- À PROPOS -->
+    <section id="a-propos" class="section">
+      <div class="container">
+        <h2>À propos</h2>
+        <div class="about">
+          <div class="about-text">
+            <p class="lead">Bonjour, je suis <strong>Jaques Durand</strong>.</p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipiscing elit.
+              Sit amet consectetur adipiscing elit quisque faucibus ex.
+              Adipiscing elit quisque faucibus ex sapien vitae pellentesque.
+            </p>
+            <p>
+              <a class="button" href="#contact">Me contacter</a>
+              <a class="button button-outline" href="#">Télécharger mon CV</a>
+            </p>
+          </div>
+          <img class="avatar" src="jaques.png" alt="Portrait de Jaques Durand" width="200" height="200">
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences" class="section section-alt">
+      <div class="container">
+        <h2>Compétences</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Catégorie 1</h3>
+            <ul class="tags">
+              <li>Compétence A</li>
+              <li>Compétence B</li>
+              <li>Compétence C</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Catégorie 2</h3>
+            <ul class="tags">
+              <li>Compétence D</li>
+              <li>Compétence E</li>
+              <li>Compétence F</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Catégorie 3</h3>
+            <ul class="tags">
+              <li>Compétence G</li>
+              <li>Compétence H</li>
+              <li>Compétence I</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section">
+      <div class="container">
+        <h2>Projets</h2>
+        <div class="projects-grid">
+
+          <article class="card">
+            <h3>Titre du projet 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            <ul class="tags">
+              <li>Compétence A</li>
+              <li>Compétence B</li>
+            </ul>
+            <p class="card-links">
+              <a href="#">Voir le projet</a>
+              <a href="#">Code source</a>
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Titre du projet 2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            <ul class="tags">
+              <li>Compétence C</li>
+              <li>Compétence D</li>
+            </ul>
+            <p class="card-links">
+              <a href="#">Voir le projet</a>
+              <a href="#">Code source</a>
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Titre du projet 3</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            <ul class="tags">
+              <li>Compétence E</li>
+              <li>Compétence F</li>
+            </ul>
+            <p class="card-links">
+              <a href="#">Voir le projet</a>
+              <a href="#">Code source</a>
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="lead">Un projet, une question, une opportunité ? Écrivez-moi.</p>
+
+        <div class="contact-grid">
+          <ul class="contact-links">
+            <li><a href="mailto:prenom.nom@exemple.fr">jaques.durand@exemple.fr</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+
+          <!-- Remplacez l'attribut action par l'adresse de votre service de formulaire -->
+          <form class="contact-form" action="#" method="post">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="button">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Alexis Clavreul--Petit. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
