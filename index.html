@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alexis Clavreul--Petit — Portfolio</title>
-  <meta name="description" content="Portfolio de Prénom Nom, [votre métier].">
+  <meta name="description" content="Portfolio d'Alexis Clavreul--Petit.">
   <link rel="stylesheet" href="style.css">
   <!-- Appliqué dès le chargement pour éviter un flash de thème -->
   <script src="theme.js"></script>
@@ -42,7 +42,7 @@
   <main>
 
     <!-- À PROPOS -->
-    <section id="a-propos" class="section">
+    <section id="a-propos" class="section reveal-fade">
       <div class="container">
         <h2>À propos</h2>
         <div class="about">
@@ -64,30 +64,42 @@
     </section>
 
     <!-- COMPÉTENCES -->
-    <section id="competences" class="section section-alt">
+    <section id="competences" class="section section-alt reveal-up">
       <div class="container">
         <h2>Compétences</h2>
+        <p class="skill-filter-help">Cliquez sur une compétence pour filtrer les projets, puis à nouveau pour tout afficher.</p>
         <div class="skills-grid">
+
           <div class="skill-group">
             <h3>Techniques</h3>
             <ul class="tags">
-              <li>Java</li>
-              <li>Go</li>
-              <li>Python</li>
-              <li>Gestion de projets</li>
-              <li>HTML/CSS</li>
-              <li>Bases de données SQL</li>
+              <li><button type="button" class="skill-filter" data-skill="Java" aria-pressed="false">Java</button></li>
+              <li><button type="button" class="skill-filter" data-skill="Go" aria-pressed="false">Go</button></li>
+              <li><button type="button" class="skill-filter" data-skill="Python" aria-pressed="false">Python</button></li>
+              <li><button type="button" class="skill-filter" data-skill="Gestion de projets" aria-pressed="false">Gestion de projets</button></li>
+              <li><button type="button" class="skill-filter" data-skill="HTML/CSS" aria-pressed="false">HTML/CSS</button></li>
+              <li><button type="button" class="skill-filter" data-skill="Bases de données SQL" aria-pressed="false">Bases de données SQL</button></li>
             </ul>
           </div>
+
           <div class="skill-group">
             <h3>Humaines</h3>
             <ul class="tags">
-              <li>Patience</li>
-              <li>Esprit d'équipe</li>
-              <li>Pédagogie</li>
-              <li>Humour</li>
+              <li><button type="button" class="skill-filter" data-skill="Patience" aria-pressed="false">Patience</button></li>
+              <li><button type="button" class="skill-filter" data-skill="Esprit d'équipe" aria-pressed="false">Esprit d'équipe</button></li>
+              <li><button type="button" class="skill-filter" data-skill="Pédagogie" aria-pressed="false">Pédagogie</button></li>
+              <li><button type="button" class="skill-filter" data-skill="Humour" aria-pressed="false">Humour</button></li>
             </ul>
           </div>
+
+          <div class="skill-group">
+            <h3>Langues</h3>
+            <ul class="tags">
+              <li><button type="button" class="skill-filter" data-skill="Anglais" aria-pressed="false">Anglais</button></li>
+              <li><button type="button" class="skill-filter" data-skill="Français" aria-pressed="false">Français</button></li>
+            </ul>
+          </div>
+
         </div>
       </div>
     </section>
@@ -104,46 +116,52 @@
           </button>
           <div class="projects-viewport">
             <div class="projects-track">
-              <article class="card">
+              <article class="card reveal-up">
                 <h3>Sombre Obscur</h3>
                 <p>Jeu de type RPG en tour par tour en ligne de commande, réalisé en groupe dans le cardre ses Ymmersions.</p>
                 <ul class="tags">
                   <li>Go</li>
                   <li>Gestion de projets</li>
+                  <li>Français</li>
                 </ul>
                 <p class="card-links">
                   <a href="#">Code source</a>
                 </p>
               </article>
 
-              <article class="card">
+              <article class="card reveal-up">
                 <h3>Batim'Connect</h3>
                 <p>Réalisation du site web pour l'évènement autour des batiments connectés à Nantes, Batim'Connect</p>
                 <ul class="tags">
-                  <li>HTM/CSS</li>
+                  <li>HTML/CSS</li>
+                  <li>Français</li>
+                  <li>Esprit d'équipe</li>
                 </ul>
                 <p class="card-links">
                   <a href="#">Code source</a>
                 </p>
               </article>
 
-              <article class="card">
+              <article class="card reveal-up">
                 <h3>Quizz Python</h3>
                 <p>Projet de Quizz aléatoire réalisé en python, exploitant une base de données.</p>
                 <ul class="tags">
                   <li>Python</li>
                   <li>Bases de données SQL</li>
+                  <li>Français</li>
                 </ul>
                 <p class="card-links">
                   <a href="#">Code source</a>
                 </p>
               </article>
 
-              <article class="card">
+              <article class="card reveal-up">
                 <h3>AL44jpp's Make A Wish</h3>
                 <p>Mod minecraft ajoutant divers fonctionalités sur le thème de la nuit, des étoiles filantes et des voeux.</p>
                 <ul class="tags">
                   <li>Java</li>
+                  <li>Patience</li>
+                  <li>Anglais</li>
                 </ul>
                 <p class="card-links">
                   <a href="#">Code source</a>

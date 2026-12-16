@@ -7,14 +7,6 @@
   var systemDark = window.matchMedia("(prefers-color-scheme: dark)");
 
   // Appliquer le choix mémorisé tout de suite (script chargé dans le <head>)
-  try {
-    var saved = localStorage.getItem(STORAGE_KEY);
-    if (saved === "light" || saved === "dark") {
-      root.setAttribute("data-theme", saved);
-    }
-  } catch (e) {
-    // Stockage indisponible : on reste sur le thème du navigateur
-  }
 
   function currentTheme() {
     var forced = root.getAttribute("data-theme");

@@ -4,4 +4,12 @@
 
 2 - voici les modifications que j'ai apportées. ajoute un bouton dans l'en-tête de la page permettant de basculer du mode clair au mode sombre et inversement. le thème par défaut de la page est celui du navigateur.
 
--> bouton pour changer de thème, script JS pour gérer l'interaction avec, modification du CSS pour appliquer le choix de l'utilisateur.
+-> bouton pour changer de thème, script JS pour gérer l'interaction avec, modification du CSS pour appliquer le choix de l'utilisateur. Le thème est sauvegardé à la prochaine visite de la page.
+
+3 - Crée un carrousel de projets avec JavaScript, trois projets affichés à la foi ou un sur petit écran (mobile, montres connectées.) avec un bouton flèche à gauge et à droite du/des projets affichés pour basculer au projet suivant. il doit y avoir 5 projets, avec des titres et descriptions temporaires.
+
+-> Projets initialement en grille changés en carrousel affichant trois projets à la fois, chacun avec ses compétences associées. les effets de survol de la souris sont conservés. En mode petite fenêtre, le carrousel n'affiche qu'un seul projet à la fois.
+
+4 - ajoute des animations d'entrées pour la section à propos (fade-in) ainsi que pour les différents projets (fade-in + glissage vers le haut). ajoute également l'effet de remontée pour la section compétences. 
+
+-> les éléments des sections compétences, à propos et Projets apparaissent maintenant avec un effet de fade-in et de remontée. cette animation est désactivée si l'utilisateur spécifie dans ses paramètres navigateurs ou système de réduire les animations. 
