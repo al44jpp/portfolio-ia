@@ -1,15 +1,51 @@
+ --- Documentation de la création de la page ---
+
+Pourchaque prompt utilisé, descriiption des modifications que l'IA a apporté et des actions entreprises.
+
+
+
 1 - Crée le squelette d'une page HTML qui servira de portfolio, avec des sections A propos, Compétences, Projets, Contact. Ajoute une feuille de style CSS très simple avec un thème moderne et sobre.
 
 -> page avec mode sombre/clair automatique, pied et en-tête, quatre sections, boutons fonctionnels, ect.
 
-2 - voici les modifications que j'ai apportées. ajoute un bouton dans l'en-tête de la page permettant de basculer du mode clair au mode sombre et inversement. le thème par défaut de la page est celui du navigateur.
+Action apportées: Changement du style CSS par rapport à mes préférences, Ajout des descriptions, de placeholders pour les projets et les compétences en l'attente d'un caroussel de projet fonctionnel.
+
+
+
+
+2 - ajoute un bouton dans l'en-tête de la page permettant de basculer du mode clair au mode sombre et inversement. le thème par défaut de la page est celui du navigateur.
 
 -> bouton pour changer de thème, script JS pour gérer l'interaction avec, modification du CSS pour appliquer le choix de l'utilisateur. Le thème est sauvegardé à la prochaine visite de la page.
+
+Action apportées: Changement mineurs du style du bouton, personalisation du style CSS en mode clair. Suppression de la sauvegarde du thème à la prochaine visite. (je préferais qu'il se remette simplement sur le thème par défaut du navigateur).
+
+
 
 3 - Crée un carrousel de projets avec JavaScript, trois projets affichés à la foi ou un sur petit écran (mobile, montres connectées.) avec un bouton flèche à gauge et à droite du/des projets affichés pour basculer au projet suivant. il doit y avoir 5 projets, avec des titres et descriptions temporaires.
 
 -> Projets initialement en grille changés en carrousel affichant trois projets à la fois, chacun avec ses compétences associées. les effets de survol de la souris sont conservés. En mode petite fenêtre, le carrousel n'affiche qu'un seul projet à la fois.
 
+Action apportées: Vérification du fonctionnement, changement des porjets avec leurs vrais titres et descriptions, ajout de compétences sur chaque projet et ajout des diverses compétences.
+
+
+
+
 4 - ajoute des animations d'entrées pour la section à propos (fade-in) ainsi que pour les différents projets (fade-in + glissage vers le haut). ajoute également l'effet de remontée pour la section compétences. 
 
 -> les éléments des sections compétences, à propos et Projets apparaissent maintenant avec un effet de fade-in et de remontée. cette animation est désactivée si l'utilisateur spécifie dans ses paramètres navigateurs ou système de réduire les animations. 
+
+Action apportées: Changement mineurs pour personnaliser les animations et tests sur différents formats de fenètres et navigateurs.
+
+
+
+
+5 - ajoute avec javascript un système de tri par compétences: lorsqu'on clique sur une des compétences dans la partie "compétences", seuls les projets avec cette compétences apparaissent.
+
+-> les éléments de la section compétences sont maintenant des boutons cliquables, qui mettent à jour le caroussel des projets en n'afficheant que les projets correspondant à la compétence cliquée. 
+
+Action apportées: Test avec les différentes compétences, tes avec l'agout de compétences dans des projets existants et dans de nouveaux projets. Personalisation des boutons.
+
+
+
+Action apportées: changement de la descriiption dans la section à propos, ajout d'un placeholder pdf pour le bouton de téléchargement.
+
