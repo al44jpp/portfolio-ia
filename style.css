@@ -43,6 +43,36 @@
   --accent-hover: #269f48;
 }
 
+/* Palette temporaire pendant le mode destruction */
+:root.destruction-mode {
+  --bg: #fff8f7;
+  --bg-alt: #f7e9e8;
+  --surface: #fff9f8;
+  --border: #e8c1be;
+  --accent: #d93025;
+  --accent-hover: #b42318;
+}
+
+:root[data-theme="dark"].destruction-mode {
+  --bg: #181315;
+  --bg-alt: #211719;
+  --surface: #281a1c;
+  --border: #55312f;
+  --accent: #ff5b50;
+  --accent-hover: #ff776d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]).destruction-mode {
+    --bg: #181315;
+    --bg-alt: #211719;
+    --surface: #281a1c;
+    --border: #55312f;
+    --accent: #ff5b50;
+    --accent-hover: #ff776d;
+  }
+}
+
 /* ===== Base ===== */
 *,
 *::before,
@@ -487,6 +517,93 @@ ul {
   margin: 0;
 }
 
+/* ===== Mode destruction ===== */
+.destruction-controls {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 20;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  padding: 0;
+  text-align: right;
+}
+
+.destruction-controls .container {
+  width: auto;
+  margin: 0;
+}
+
+.destruction-toggle {
+  padding: 0.35rem 0.7rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  background: var(--surface);
+  border-color: var(--border);
+  opacity: 0.75;
+}
+
+.destruction-toggle:hover {
+  color: red;
+  background: var(--bg-alt);
+  border: red solid 1px;
+  opacity: 1;
+  transition: 1s ease;
+}
+
+.destruction-controls.is-active .destruction-toggle {
+  color: #fff;
+  background: #b42318;
+  border-color: #b42318;
+  opacity: 1;
+}
+
+.destruction-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.destruction-status {
+  display: none;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.destruction-controls.is-active .destruction-status {
+  display: block;
+}
+
+.destruction-effect {
+  pointer-events: none;
+  animation: destruction-burst 0.6s cubic-bezier(0.55, 0, 1, 0.45) forwards;
+}
+
+.destruction-hidden {
+  display: none !important;
+}
+
+@keyframes destruction-burst {
+  0% {
+    opacity: 1;
+    filter: none;
+    transform: translate(0) rotate(0) scale(1);
+    clip-path: inset(0);
+  }
+
+  35% {
+    filter: drop-shadow(0 0 0.75rem #e5484d);
+    transform: translate(-4px, -2px) rotate(-2deg) scale(1.03);
+  }
+
+  100% {
+    opacity: 0;
+    filter: blur(8px) grayscale(1);
+    transform: translate(8px, 18px) rotate(7deg) scale(0.82);
+    clip-path: inset(45% 20% 45% 20%);
+  }
+}
+
 /* ===== Responsive ===== */
 @media (max-width: 640px) {
   .section {
@@ -547,6 +664,10 @@ html.js-reveal-ready .reveal-up.is-visible {
 @media (prefers-reduced-motion: reduce) {
   .projects-track {
     transition: none;
+  }
+
+  .destruction-effect {
+    animation: none;
   }
 
   html.js-reveal-ready .reveal-fade,
